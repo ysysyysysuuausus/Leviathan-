@@ -62,6 +62,24 @@
       "role": "Добытчик",
       "description": "--Участник фракции--",
       "skin": "zellan_0.png"
+    },
+    {
+      "nickname": "Dragon_Godfri",
+      "role": "Строитель",
+      "description": "--Участник фракции--",
+      "skin": "Dragon_Godfri.png"
+    },
+    {
+      "nickname": "Vegmist",
+      "role": "Глубинник",
+      "description": "--Участник фракции--",
+      "skin": "Vegmist.png"
+    }
+    {
+      "nickname": "mrsamuray",
+      "role": "Защитник",
+      "description": "--Участник фракции--",
+      "skin": "mrsamuray.png"
     }
   ],
   "links": {
