@@ -80,6 +80,12 @@
       "role": "Защитник",
       "description": "--Участник фракции--",
       "skin": "mrsamuray.png"
+    },
+    {
+      "nickname": "f1lexxty",
+      "role": "Строитель",
+      "description": "--Участник фракции--",
+      "skin": "f1lexxty.png"
     }
   ],
   "links": {
